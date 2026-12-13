@@ -27,6 +27,7 @@ ArchitecturesInstallIn64BitMode=x64compatible
 CloseApplications=yes
 CloseApplicationsFilter=Autoclicker.exe
 RestartApplications=no
+SetupIconFile=..\src\Autoclicker\Autoclicker.ico
 UninstallDisplayIcon={app}\Autoclicker.exe
 OutputDir={#PackageOutputDir}
 OutputBaseFilename=Autoclicker-Setup-{#AppVersion}-win-x64

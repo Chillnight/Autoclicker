@@ -6,11 +6,13 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Autoclicker.ico</ApplicationIcon>
     <AssemblyName>Autoclicker</AssemblyName>
-    <Version>1.2.1</Version>
+    <Version>1.2.1.1</Version>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
   <ItemGroup>
+    <Resource Include="Autoclicker.ico" />
     <ProjectReference Include="../Autoclicker.Core/Autoclicker.Core.csproj" />
     <InternalsVisibleTo Include="Autoclicker.NativeTests" />
     <InternalsVisibleTo Include="Autoclicker.UiTests" />

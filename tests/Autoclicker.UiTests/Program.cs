@@ -56,6 +56,8 @@ internal static class Program
             {
                 await WaitUntilAsync(() => window.IsEnabled);
                 window.UpdateLayout();
+                Check(window.Icon is BitmapSource { PixelWidth: > 0, PixelHeight: > 0 },
+                    "The main window loads the embedded application icon");
                 var scroll = (ScrollViewer)window.FindName("MainScrollViewer");
                 var apply = Button("ApplyHotkeysButton");
                 var applyBottom = apply.TranslatePoint(new Point(0, apply.ActualHeight), scroll).Y;
